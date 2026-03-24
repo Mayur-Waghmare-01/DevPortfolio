@@ -1,0 +1,5 @@
+{
+  "name": "Portfolio",
+  "description": "A high-end, immersive game development portfolio for VR specialists, featuring a public showcase and an AI-powered admin dashboard with persistent database storage and file uploads.",
+  "requestFramePermissions": []
+}
